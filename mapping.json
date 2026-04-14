@@ -1,0 +1,32 @@
+{
+    "_comment": "Maps spreadsheet column names (left) → PDF form field names (right).",
+    "_note": "Remove this _comment and _note key before use, or the script will ignore them (non-string keys are skipped).",
+
+    "mappings": {
+        "PPO ID": "member_id",
+        "Medical Check Box": "plan_type",
+        "Full Name": "full_name",
+        "First Name": "first_name",
+        "Last Name": "last_name",
+        "DOB": "birthdate",
+        "AR Comment": "reference_number",
+        "AR Status": "claim_id",
+        "DOS": "service_dates",
+        "Services": "cpt_hcpc",
+        "Recon": "recon",
+        "initial": "initial"
+    },
+
+    "static_values": {
+        "provider_name": "AAA DME, INC.",
+        "tin_npi": "332801744/1316751811",
+        "contact_name_title": "ALAN STEVENSON - BILLING MANAGER",
+        "contact_address": "25 ELM PL STE 401 BROOKLYN, NY 11201",
+        "contact_phone": "(954) 417-7926",
+        "contact_fax": "(347) 896-1308",
+        "contact_email": "aaadmeinc@gmail.com",
+        "explanation": "This denial is a clerical error.\nThe provider’s location and status were updated via Aetna Credentialing under Case #332839444\n(DCN: 260408081762).The provider is active under Aetna ID: 8985033 and PTAN: 8341410001.\nPlease cross-reference the completed credentialing case and reprocess this claim for payment.",
+        "health_plan": "AETNA Medicare Advantage PPO Plan",
+        "today_date": "__TODAY__"
+    }
+}
